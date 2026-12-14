@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pradeep Choudhari | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Pradeep<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+                <h1>Hello, I'm <span>Pradeep Choudhari</span></h1>
+
+                <h2>First-Year Engineering Student</h2>
+
+                <p>
+                    I am passionate about technology, programming,
+                    and creating modern websites. I enjoy learning
+                    new skills and solving real-world problems.
+                </p>
+
+                <a href="#contact" class="btn">Contact Me</a>
+            </div>
+
+            <div class="profile-card">
+                <img
+                    src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=500"
+                    alt="Profile portrait"
+                >
+                <h3>Pradeep Choudhari</h3>
+                <p>Future Software Engineer</p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <p class="section-label">GET TO KNOW ME</p>
+            <h2 class="section-title">About <span>Me</span></h2>
+
+            <div class="about-content">
+                <p>
+                    My name is Pradeep Choudhari. I am a first-year
+                    engineering student at Alard University.
+                    I am interested in web development, programming,
+                    technology, and innovation.
+                </p>
+
+                <p>
+                    My goal is to become a skilled software engineer
+                    and develop useful applications and websites.
+                    I believe in continuous learning and improving
+                    my technical skills.
+                </p>
+
+                <div class="about-details">
+                    <div><strong>College:</strong> Alard University</div>
+                    <div><strong>Course:</strong> Engineering</div>
+                    <div><strong>Interests:</strong> Coding, Technology, Design</div>
+                    <div><strong>Goal:</strong> Software Engineer</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <p class="section-label">WHAT I CAN DO</p>
+            <h2 class="section-title">My <span>Skills</span></h2>
+
+            <div class="skills-container">
+                <div class="skill-card">
+                    <h3>HTML5</h3>
+                    <p>Building structured web pages.</p>
+                    <div class="progress"><span style="width: 85%"></span></div>
+                </div>
+
+                <div class="skill-card">
+                    <h3>CSS3</h3>
+                    <p>Designing attractive websites.</p>
+                    <div class="progress"><span style="width: 75%"></span></div>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Python</h3>
+                    <p>Learning programming fundamentals.</p>
+                    <div class="progress"><span style="width: 65%"></span></div>
+                </div>
+
+                <div class="skill-card">
+                    <h3>C Programming</h3>
+                    <p>Understanding logic and problem solving.</p>
+                    <div class="progress"><span style="width: 60%"></span></div>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Communication</h3>
+                    <p>Sharing ideas and working with others.</p>
+                    <div class="progress"><span style="width: 80%"></span></div>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Problem Solving</h3>
+                    <p>Finding logical solutions to challenges.</p>
+                    <div class="progress"><span style="width: 70%"></span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <p class="section-label">MY RECENT WORK</p>
+            <h2 class="section-title">My <span>Projects</span></h2>
+
+            <div class="projects-container">
+                <article class="project-card">
+                    <div class="project-visual visual-one">
+                        <span>01</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Personal Portfolio Website</h3>
+                        <p>
+                            A responsive personal website created
+                            using HTML and CSS to showcase my
+                            introduction, skills, and projects.
+                        </p>
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-visual visual-two">
+                        <span>02</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Student Task Planner</h3>
+                        <p>
+                            A simple task planner concept designed
+                            to help students organize their daily
+                            activities and study schedules.
+                        </p>
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <p class="section-label">LET'S CONNECT</p>
+            <h2 class="section-title">Contact <span>Me</span></h2>
+
+            <form class="contact-form" action="#" method="get">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject"
+                       placeholder="Enter subject" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message"
+                          placeholder="Write your message"
+                          rows="5" required></textarea>
+
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <h3>Pradeep<span>.</span></h3>
+        <p>Designed and developed by Pradeep Choudhari.</p>
+
+        <div class="social-links">
+            <a href="https://github.com/" target="_blank"
+               rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/" target="_blank"
+               rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.instagram.com/" target="_blank"
+               rel="noopener noreferrer">Instagram</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 Pradeep Choudhari. All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
